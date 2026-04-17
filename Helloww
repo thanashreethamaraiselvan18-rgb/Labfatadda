@@ -1,0 +1,13 @@
+package hehe;
+
+import java.util.Date;
+
+public class App {
+    public static void main(String[] args) {
+        System.out.println("---------------------------------------");
+        System.out.println("Java Build Successful!");
+        System.out.println("Execution Time: " + new Date());
+        System.out.println("Status: Pipeline working correctly.");
+        System.out.println("---------------------------------------");
+    }
+}
